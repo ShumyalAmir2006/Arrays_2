@@ -1,0 +1,3 @@
+﻿  main.cpp
+I:\PROJECT\Arrays\Random_array_Program\Random_array_Program\main.cpp(11,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  Random_array_Program.vcxproj -> I:\PROJECT\Arrays\Random_array_Program\x64\Debug\Random_array_Program.exe

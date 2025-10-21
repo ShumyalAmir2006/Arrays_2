@@ -1,0 +1,3 @@
+﻿  main.cpp
+I:\PROJECT\Arrays\even_and_odd_with_random_values\even_and_odd_with_random_values\main.cpp(11,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  even_and_odd_with_random_values.vcxproj -> I:\PROJECT\Arrays\even_and_odd_with_random_values\x64\Debug\even_and_odd_with_random_values.exe
